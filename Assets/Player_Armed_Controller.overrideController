@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Player_Armed_Controller
+  m_Controller: {fileID: 9100000, guid: f84faf479e6b1b94196491526c323434, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 24f76d08a74302d4cbc877e212054c50, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: ea3e590df8783d248829ad03466c47b5, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 92fa879aab2423a4eb03604cc32af14a, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 167e2761631baef45add973f1e82a590, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 64d66a3684ade154e976bacc3649e5b2, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 658a240bd1e8d464a9943757b1442ca5, type: 3}
